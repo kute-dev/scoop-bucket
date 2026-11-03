@@ -1,19 +1,19 @@
 {
-    "version": "0.12.3",
+    "version": "0.12.4",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kute-dev/kute/releases/download/v0.12.3/kute_0.12.3_windows_amd64.zip",
+            "url": "https://github.com/kute-dev/kute/releases/download/v0.12.4/kute_0.12.4_windows_amd64.zip",
             "bin": [
                 "kute.exe"
             ],
-            "hash": "959ba2292fe426f6b418cf7cd27966c2e6bb9cfe55a0f35e38f8640c5dd16544"
+            "hash": "c6b87e925d5b9165e0c112c5359b44af598aa567e3de422877f8bf496ca7704c"
         },
         "arm64": {
-            "url": "https://github.com/kute-dev/kute/releases/download/v0.12.3/kute_0.12.3_windows_arm64.zip",
+            "url": "https://github.com/kute-dev/kute/releases/download/v0.12.4/kute_0.12.4_windows_arm64.zip",
             "bin": [
                 "kute.exe"
             ],
-            "hash": "32085cee861fe70dad0c50b002b15f1829cb7326041b1b8fc737393943285ade"
+            "hash": "34d5c06b7683fb4af86b458f3256f00ad23ec84511923f0fe904501451bde691"
         }
     },
     "homepage": "https://github.com/kute-dev/kute",
